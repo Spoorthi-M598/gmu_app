@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1657900044",
+    "project_id": "gmu-app-c80b2",
+    "storage_bucket": "gmu-app-c80b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1657900044:android:1f58e450e4a35c55e8f229",
+        "android_client_info": {
+          "package_name": "com.info.GMUapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEF6GRapuP6p0f0w5e54KOkBrHeGGSIMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
